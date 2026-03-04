@@ -15,4 +15,4 @@ LSC Roleplay, sürdürülebilir ve gerçekçilik odaklı bir rol yapma deneyimi 
 
 ##
 
-_LSC Roleplay_ <br>
+_LSC Roleplay_
